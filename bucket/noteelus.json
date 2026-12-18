@@ -1,0 +1,30 @@
+{
+  "version": "1.0.253",
+  "description": "Offline-first Markdown notes app with live math tables, charts, offline 2D/3D travel maps, Spaces, weekly Agenda, whiteboard, and AES-256-GCM encrypted folders.",
+  "homepage": "https://noteelus.github.io/",
+  "license": "AGPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.253/Noteelus-1.0.253-windows.exe#/dl.7z",
+      "hash": "1318b7a97bdada811cea7b236199aa50a76dc1637ff3a49c8f1390197b4a74cf"
+    }
+  },
+  "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+  "bin": "Noteelus.exe",
+  "shortcuts": [
+    [
+      "Noteelus.exe",
+      "Noteelus"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/Noteelus/noteelus.github.io"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v$version/Noteelus-$version-windows.exe#/dl.7z"
+      }
+    }
+  }
+}
