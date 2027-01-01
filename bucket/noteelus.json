@@ -1,30 +1,30 @@
 {
-  "version": "1.0.347",
-  "description": "Free, minimalist offline notebook with live budgets, charts, offline 2D/3D travel maps, Spaces, weekly agenda, comic reader, whiteboard, and password-locked folders.",
-  "homepage": "https://noteelus.github.io/",
-  "license": "AGPL-3.0-only",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.347/Noteelus-1.0.347-windows.exe#/dl.7z",
-      "hash": "dcfb02424555f51c701fe6e7650fa6f65e09656bf86e4fc951843de510b77127"
-    }
-  },
-  "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
-  "bin": "Noteelus.exe",
-  "shortcuts": [
-    [
-      "Noteelus.exe",
-      "Noteelus"
-    ]
-  ],
-  "checkver": {
-    "github": "https://github.com/Noteelus/noteelus.github.io"
-  },
-  "autoupdate": {
+    "version": "1.0.363",
+    "description": "Free, minimalist offline notebook with live budgets, charts, offline 2D/3D travel maps, Spaces, weekly agenda, comic reader, whiteboard, and password-locked folders.",
+    "homepage": "https://noteelus.github.io/",
+    "license": "AGPL-3.0-only",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v$version/Noteelus-$version-windows.exe#/dl.7z"
-      }
+        "64bit": {
+            "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.363/Noteelus-1.0.363-windows.exe",
+            "hash": "7cd16ad89d8a073bae3348bc1021f2e22a8c8f7117129185c62041d9b83334a9"
+        }
+    },
+    "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "bin": "Noteelus.exe",
+    "shortcuts": [
+        [
+            "Noteelus.exe",
+            "Noteelus"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Noteelus/noteelus.github.io"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v$version/Noteelus-$version-windows.exe#/dl.7z"
+            }
+        }
     }
-  }
 }
